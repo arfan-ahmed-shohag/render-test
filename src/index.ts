@@ -4,7 +4,7 @@ import { Hono } from "hono";
 const app = new Hono();
 
 app.get("/", (c) => {
-  return c.text("Hello World from Hono!");
+  return c.text("Hello World from Hono using docker!");
 });
 
 app.get("/api/hello", (c) => {
