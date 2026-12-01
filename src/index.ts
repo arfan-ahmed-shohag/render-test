@@ -10,7 +10,7 @@ app.get("/", (c) => {
 app.get("/api/hello", (c) => {
   return c.json({
     success: true,
-    message: "Hello World from Docker!",
+    message: "Hello World from Docker Using Hono!",
     version: "1.0.0",
   });
 });
